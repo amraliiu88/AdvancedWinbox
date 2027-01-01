@@ -1,15 +1,16 @@
 <div align="center">
 
-<img src="winbox-hero.svg" width="100%" alt="Advanced Winbox independent Windows network toolkit — conceptual interface illustration" />
+<img src="https://raw.githubusercontent.com/amraliiu88/AdvancedWinbox/459db5acfc3d0ef947df75d6b95b1f218ae23c45/winbox-hero.svg" width="100%" alt="Advanced Winbox independent Windows network toolkit — conceptual interface illustration" />
 
 **Three network utilities in one portable Windows application.**  
 ابزار یکپارچه مدیریت و بررسی شبکه، ساختهٔ امیرعلی جبلی
 
 ### Download | دانلود
 
-<a href="https://github.com/amraliiu88/AdvancedWinbox/releases/download/v1.0.0/AdvancedWinbox-portable-x64.exe"><img src="download-windows.svg" width="370" alt="Windows x64 Advanced Winbox portable EXE v1.0.0 test release" /></a>
+<a href="https://github.com/amraliiu88/AdvancedWinbox/releases/download/v1.0.2/AdvancedWinbox-portable-x64.exe"><img src="https://raw.githubusercontent.com/amraliiu88/AdvancedWinbox/05534d119286faeb2e3928a60bbc985b980a8924/download-windows.svg" width="370" alt="Windows x64 Advanced Winbox portable EXE v1.0.2 owner-approved pre-release" /></a>
 
-[Direct EXE download](https://github.com/amraliiu88/AdvancedWinbox/releases/download/v1.0.0/AdvancedWinbox-portable-x64.exe) · [Release notes](https://github.com/amraliiu88/AdvancedWinbox/releases/tag/v1.0.0)
+**v1.0.2 — نسخهٔ آزمایشی تأییدشده توسط امیر**  
+[GitHub Releases · بایگانی نسخه‌ها](https://github.com/amraliiu88/AdvancedWinbox/releases)
 
 </div>
 
@@ -23,12 +24,12 @@
 
 | Item | Status |
 | --- | --- |
-| Version | v1.0.0, test pre-release |
+| Version | v1.0.2, owner-approved test pre-release |
 | Architecture | Windows x64, self-contained single EXE |
-| File size | 72,926,996 bytes |
-| SHA-256 | `2f4c2e258c0a38152544935c2a4bdde19c389c854cb6286a03a430e6f99dba4c` |
-| Core tests | 21/21 passed, including TFTP GET/PUT with exact byte integrity |
-| Native Windows UI and real MikroTik | Not yet verified |
+| File size | 72,963,860 bytes |
+| SHA-256 | `3576d1dba4bdc3bd20c32a8b1de32300f11396a90b0a64243fb0da15806348dc` |
+| Core tests | 36/36 passed, including the previously tested core functions and signed updater verification |
+| Native Windows app | Owner-approved; router connectivity and native restart/rollback not independently verified |
 
 The banner is a concept illustration, not an actual scan. This is an independent project, not an official MikroTik or Advanced IP Scanner product. The integrated official utilities remain subject to their own licenses.
 
